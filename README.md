@@ -133,6 +133,7 @@ Ready-to-use JSON and CSV datasets for competitive analysis.
 | [PokeAPI/api-data](https://github.com/PokeAPI/api-data) | JSON | Static snapshot of all PokéAPI responses — ideal for offline use or self-hosting |
 | [fanzeyi/pokemon.json](https://github.com/fanzeyi/pokemon.json) | JSON | Simplified Pokémon data including base stats and types for all 1025 Pokémon |
 | [pkmn/ps — sets/](https://github.com/pkmn/ps/tree/main/sets) | JSON | Curated competitive set data across VGC and Smogon formats |
+| [TypeMatchup type chart dataset](https://github.com/lincyang720/type-chart-calculator/tree/main/dataset) | CSV/JSON | Generation 6–9 defensive multipliers for all 18 single and 153 dual types. [Browse the dual-type chart](https://www.typematchup.org/dual-type-chart). |
 
 ---
 
